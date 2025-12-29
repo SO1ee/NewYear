@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
+.section1{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    height:100vh;
+    width:100%;
+
+}
+.section1 h2{
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+    font-size:3.6em;
+    color:#c2185b;
+    margin: 0;
+}
+.section1 button{
+     background: whitesmoke;
+    /*color: rgba(255, 255, 255, 0.9); /* light smokey white text */ 
+    border:none;
+    color:#c2185b;
+    /* font-family: "Tangerine", cursive;  */
+    font-size: 1.4rem; 
+    font-weight: 700; 
+    border-radius: 8px; 
+    padding: 0.6rem 1.5rem; 
+    cursor: pointer;
+    margin-top:6%;  
+}
+@media (max-width: 479px) {
+    .section1 h2{
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+    font-size:2.5em;
+    color:#c2185b;
+}
+}
+@media (min-width: 480px) and (max-width: 767px) {
+    .section1 h2{
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+    font-size:2.8em;
+    color:#c2185b;
+}
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    .section1 h2{
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+    font-size:2.9em;
+    color:#c2185b;
+}
+}
+@media (min-width: 1024px) and (max-width: 1439px) {}
+@media (min-width: 1440px) and (max-width: 1919px){}
+@media (min-width: 1920px){}

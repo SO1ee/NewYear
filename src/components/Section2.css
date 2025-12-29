@@ -1,0 +1,25 @@
+/* .section2{
+    background-color: aliceblue;
+} */
+.section2 { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); 
+    gap: 1.5rem; 
+    padding: 2rem; 
+    /* width:80%;
+    position:relative;
+    left:8%; */
+}
+.section2-1{
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+}
+@media (max-width: 479px) {
+    .section2 { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 1.5rem; 
+    padding: 2rem; 
+}
+}

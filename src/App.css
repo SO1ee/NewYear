@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap');
+body{
+  background: linear-gradient(to bottom, #ffb6c1, #fff);
+  margin:0;
+  padding:0;
+}
+body::-webkit-scrollbar { display: none;  /*hide scrollbar*/} 
+.overlay{
+  position:fixed;
+  left:0;
+  top:0;
+  width:100vw;
+  height:100vh;
+  background: linear-gradient(to bottom, #ffb6c1, #fff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.modal{
+  padding:2rem;
+  text-align:center;
+}
+.modal h2{
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size:3.6em;
+  color:#c2185b;
+}
+.modal input{
+  padding:0.5rem;
+  margin:1rem 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size:1.6em;
+}
+.modal button{
+  background: whitesmoke;
+  border:none;
+  padding:0.5rem 1rem;
+  border-radius:6px;
+  cursor: pointer;
+  font-size:1.6em;
+}
+.hearts{
+  width:100%;
+  height:100%;
+}
+.hearts span{
+  font-size: 2rem; 
+  animation: float 6s linear infinite;
+}
+@keyframes float { 
+  0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+  30% { opacity: 1; } 
+  100% { transform: translateY(-10vh) scale(1); opacity: 0; } 
+}
+/*Media query*/
+/* Extra Small - Phones */
+@media (max-width: 479px) {
+  .modal h2{
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size:3.5em;
+  color:#c2185b;
+}
+  .modal input{
+  padding:0.5rem;
+  margin:1rem 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size:1.3em;
+}
+.modal button{
+  background: whitesmoke;
+  border:none;
+  padding:0.5rem 1rem;
+  border-radius:6px;
+  cursor: pointer;
+  font-size:1.3em;
+}
+}
+
+/* Small - Smartphones */
+@media (min-width: 480px) and (max-width: 767px) {
+    .modal h2{
+      font-family: "Tangerine", cursive;
+      font-weight: 700;
+      font-style: normal;
+      font-size:3.5em;
+    }
+  .modal input{
+  padding:0.5rem;
+  margin:1rem 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size:1.5em;
+}
+  .modal button{
+  background: whitesmoke;
+  border:none;
+  padding:0.5rem 1rem;
+  border-radius:6px;
+  cursor: pointer;
+  font-size:1.5em;
+  }
+}
+
+/* Medium - Tablets Portrait */
+@media (min-width: 768px) and (max-width: 1023px) {
+      .modal h2{
+        font-family: "Tangerine", cursive;
+        font-weight: 700;
+        font-style: normal;
+        font-size:3.8em;
+        color:#c2185b;
+      }
+
+      .modal input{
+        padding:0.5rem;
+        margin:1rem 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size:1.8em;
+      }
+    .modal button{
+      background: whitesmoke;
+      border:none;
+      padding:0.5rem 1rem;
+      border-radius:6px;
+      cursor: pointer;
+      font-size:1.8em;
+    }
+}
+
+/* Large - Tablets Landscape / Small Laptops */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .modal h2{
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size:4em;
+  color:#c2185b;
+}
+  .modal input{
+  padding:0.5rem;
+  margin:1rem 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size:2em;
+}
+.modal button{
+  background: whitesmoke;
+  border:none;
+  padding:0.5rem 1rem;
+  border-radius:6px;
+  cursor: pointer;
+  font-size:2em;
+}
+}
+
+/* Extra Large - Desktops */
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .modal h2{
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size:5em;
+  color:#c2185b;
+}
+  .modal input{
+  padding:0.5rem;
+  margin:1rem 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size:2.1em;
+}
+.modal button{
+  background: whitesmoke;
+  border:none;
+  padding:0.5rem 1rem;
+  border-radius:6px;
+  cursor: pointer;
+  font-size:2.1em;
+}
+}
+
+/* Ultra Wide - 4K+ Screens */
+@media (min-width: 1920px) {
+ .modal h2{
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size:5em;
+}
+}
+
+
